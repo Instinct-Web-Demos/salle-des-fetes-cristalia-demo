@@ -168,3 +168,6 @@ html.nav-open .menu-btn i:last-child{transform:translateY(-3.3px) rotate(-45deg)
 .hero.full .btn.ghost:hover{background:rgba(251,238,238,.1);color:#fff}
 .hero.full .hero-meta{color:#e6d4d4}
 @media(max-width:900px){.hero.full{min-height:78vh}}
+.hero.full .eyebrow{color:#f2dda6;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.hero.full h1{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero.full .lead,.hero.full .hero-meta{text-shadow:0 1px 8px rgba(0,0,0,.55)}
